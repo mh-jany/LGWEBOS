@@ -1,0 +1,21 @@
+{
+  "id": "com.film2med.webos",
+  "title": "Film2Med",
+  "iconUri": "https://mh-jany.github.io/LGWEBOS/icon.png",
+  "manifest": {
+    "id": "com.film2med.webos",
+    "version": "2.0.0",
+    "type": "web",
+    "title": "Film2Med",
+    "appDescription": "Film2Med Cinema v2.0 — Native TV UI, Search & Built-in Player for LG webOS",
+    "iconUri": "https://mh-jany.github.io/LGWEBOS/icon.png",
+    "sourceUrl": "https://github.com/mh-jany/LGWEBOS",
+    "rootRequired": false,
+    "ipkUrl": "https://mh-jany.github.io/LGWEBOS/com.film2med.webos_2.0.0_all.ipk",
+    "ipkHash": {
+      "sha256": "c4481cadfa901bcfbb322f481b01360fbd006947517807e7782daeb83a7fa206"
+    },
+    "ipkSize": 268050
+  },
+  "shortDescription": "پخش آنلاین، جستجو و پلیر بومی تلویزیون برای سایت Film2Media"
+}
